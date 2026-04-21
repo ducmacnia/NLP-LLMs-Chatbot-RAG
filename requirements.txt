@@ -1,0 +1,16 @@
+numpy
+pandas
+openpyxl
+scikit-learn
+sentence-transformers
+transformers
+torch
+langchain
+langchain-community
+faiss-cpu
+rouge-score
+sacrebleu
+datasets
+ragas
+opencv-python
+paddleocr

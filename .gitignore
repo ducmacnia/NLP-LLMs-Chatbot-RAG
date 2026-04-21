@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Model and index artifacts
+*.bin
+*.pt
+*.safetensors
+qwen_vector_db/
+outputs/
+
+# Logs
+*.log
+
+# Portfolio mode: exclude bulky raw data
+/data/midterm/source_texts/DN*.txt
+/data/midterm/ocr/*.csv
+/data/midterm/dictionaries/*.xlsx
+/data/midterm/aligned_corpus/*.csv
+/data/midterm/aligned_corpus/*.xlsx
+
+# Keep sample/readme files
+!/data/**/README.md
+!/data/**/samples/**
+!/data/midterm/statistics/*.csv
+!/data/final/knowledge_base/dai_nam_text_output.txt
